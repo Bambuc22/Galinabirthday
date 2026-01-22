@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Юбилей Галины Губановой</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <!-- Титульный экран -->
+    <section class="cover">
+      <h1>50 лет — это красиво!</h1>
+      <p>Приглашение на юбилей Галины Губановой</p>
+      <button id="openBtn">Открыть приглашение</button>
+    </section>
+
+    <!-- Основная информация -->
+    <section class="info" style="display: none;">
+      <h2>Ждём вас 25 января 2026</h2>
+      <p><strong>Время:</strong> 18:00</p>
+      <p><strong>Место:</strong> Ресторан «Элегия», ул. Пушкинская, 15</p>
+      <p><strong>Дресс-код:</strong> Вечерний стиль</p>
+      
+      <div id="map"></div>
+      <button id="calendarBtn">Добавить в календарь</button>
+    </section>
+
+    <!-- Программа вечера -->
+    <section class="program" style="display: none;">
+      <h2>Программа вечера</h2>
+      <ul>
+        <li>18:00–19:00 — Встреча гостей, фуршет</li>
+        <li>19:00–19:30 — Торжественное открытие</li>
+        <li>19:30–21:00 — Конкурсы и танцы</li>
+        <li>21:00–22:00 — Торт и финальное поздравление</li>
+      </ul>
+    </section>
+
+    <!-- Интерактивные элементы -->
+    <section class="interactive" style="display: none;">
+      <h2>Ваши пожелания</h2>
+      <form id="greetingForm">
+        <textarea placeholder="Напишите поздравление Галине..."></textarea>
+        <button type="submit">Отправить</button>
+      </form>
+
+      <h3>Выберите песню для танцпола</h3>
+      <select id="songSelect">
+        <option value="song1">Песня 1</option>
+        <option value="song2">Песня 2</option>
+        <option value="song3">Песня 3</option>
+      </select>
+
+      <h3>Фотоальбом</h3>
+      <div class="slider">
+        <img src="photo1.jpg" alt="Фото 1">
+        <img src="photo2.jpg" alt="Фото 2">
+        <img src="photo3.jpg" alt="Фото 3">
+      </div>
+    </section>
+
+    <!-- Форма RSVP -->
+    <section class="rsvp" style="display: none;">
+      <h2>Подтвердите участие</h2>
+      <form id="rsvpForm">
+        <input type="text" placeholder="Ваше имя" required>
+        <input type="number" placeholder="Количество гостей" min="1" required>
+        <select>
+          <option value="">Диетические предпочтения</option>
+          <option value="veg">Вегетарианское</option>
+          <option value="gluten">Без глютена</option>
+        </select>
+        <button type="submit">Я приду!</button>
+      </form>
+      <p id="countdown">До ответа осталось: <span id="timer">3 дня</span></p>
+    </section>
+
+    <!-- Финал -->
+    <section class="final" style="display: none;">
+      <h2>Спасибо за приглашение!</h2>
+      <p>Ждём вас, чтобы вместе отметить этот особенный день!</p>
+      <p><strong>Контакт организатора:</strong> +7 (XXX) XXX-XX-XX</p>
+      <button id="shareBtn">Поделиться приглашением</button>
+    </section>
+  </div>
+</body>
+</html>
